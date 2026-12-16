@@ -1,0 +1,9 @@
+{
+  "platform": "static",
+  "storage": "local",
+  "photos": false,
+  "personal": false,
+  "auth": false,
+  "backup": "manual",
+  "databases": 0
+}
